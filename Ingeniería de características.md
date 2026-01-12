@@ -1,0 +1,1 @@
+**Feature Engineering** es el proceso de usar el conocimiento del dominio (en este caso, saber cómo funciona un reloj) para extraer variables significativas de los datos brutos. Esto hace que los algoritmos funcionen mejor y más rápido

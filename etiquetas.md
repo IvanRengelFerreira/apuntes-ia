@@ -1,0 +1,1 @@
+Salida de los modelos. En el aprendizaje supervisado es lo que solemos esperar que aprenda a generar.

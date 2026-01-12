@@ -1,0 +1,1 @@
+Reducimos el tamaño de la clase mayoritaria. Reduce sesgos pero puede llevar a sobreajuste.

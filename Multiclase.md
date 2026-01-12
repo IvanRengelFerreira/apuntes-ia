@@ -1,0 +1,1 @@
+Es cuando hay que elegir entre varias opciones

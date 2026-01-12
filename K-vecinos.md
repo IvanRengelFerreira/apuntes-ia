@@ -1,0 +1,1 @@
+Utilizar el promedio de los K datos más cercanos para imputar los valores faltantes.
